@@ -19,6 +19,9 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Sashank Yeturi",
+  other: {
+    "google-adsense-account": "ca-pub-1728719034144960",
+  },
   description:
     "Assistant Professor of CSE and full-stack developer based in Rajasthan, India - building CausalBlogs and Orion, and researching AI/ML security, Digital Character AI, and Linguistic Stenography.",
 };
