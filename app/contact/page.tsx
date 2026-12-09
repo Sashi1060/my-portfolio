@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { Github, Linkedin, Mail, MapPin, MessageCircle, Phone, Send } from "lucide-react";
 
 import { openAssistant } from "@/lib/assistant/events";
@@ -192,6 +193,12 @@ export default function ContactPage() {
                 </p>
               )}
 
+              <p className="text-xs leading-5 text-[var(--ink-soft)]">
+                Your details and message are sent through FormSubmit to my inbox so I can
+                respond. Please avoid sensitive information. Read the{" "}
+                <Link href="/privacy" className="underline underline-offset-4">Privacy Policy</Link>
+                {" "}for details.
+              </p>
               <button type="submit" disabled={isSubmitting} className="btn-primary w-full disabled:cursor-not-allowed disabled:opacity-50">
                 {isSubmitting ? "Sending..." : "Send Message"}
                 <Send className="h-4 w-4" />
